@@ -1,0 +1,6 @@
+title: X Sales — Lead Magnets
+description: Materiais técnicos pra founders solo de SaaS B2B previsível.
+theme: jekyll-theme-cayman
+markdown: kramdown
+kramdown:
+  input: GFM
